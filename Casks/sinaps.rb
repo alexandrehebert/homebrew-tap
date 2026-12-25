@@ -1,6 +1,6 @@
 cask "sinaps" do
-  version "1.1.2"
-  sha256 "69bedf521b84b0cb5f8527ecb3e43809b3353ef55de26594073ef3e174a4a8c4"
+  version "1.1.3"
+  sha256 "400f1356f2ec3599505260bb821ef44b3d4108d63a7a65d97ee7d1780226f01c"
 
   url "https://github.com/alexandrehebert/homebrew-tap/releases/download/v#{version}/SINAPS-#{version}.zip"
   name "SINAPS"
