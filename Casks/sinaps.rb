@@ -5,7 +5,7 @@ cask "sinaps" do
   url "https://github.com/alexandrehebert/homebrew-tap/releases/download/v#{version}/SINAPS-#{version}.zip"
   name "SINAPS"
   desc "Snake puzzle game with solo and local multiplayer modes"
-  homepage "https://sinaps.hebert.app/"
+  homepage "https://sinaps.axoune.dev/"
 
   app "SINAPS.app"
 end
